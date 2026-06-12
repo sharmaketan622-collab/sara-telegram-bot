@@ -1,14 +1,13 @@
 {
   "name": "sara-telegram-bot",
   "version": "1.0.0",
-  "description": "Sara AI — 200 IQ Telegram Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.24.0",
     "dotenv": "^16.4.5",
+    "groq-sdk": "^0.3.3",
     "telegraf": "^4.16.3"
   }
 }
